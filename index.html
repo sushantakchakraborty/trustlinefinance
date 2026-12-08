@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trust Line | Trusted Financial Solutions for Your Bright Future</title>
+
+  <!-- Favicon Logo -->
+  <link rel="icon" type="image/png" sizes="32x32" href="img/tlogo.png">
+  <meta name="description" content="Trust Line provides reliable financial solutions including Personal Loans, Home Loans, Business Loans, and Financial Consultation with fast approval and competitive rates.">
+  <meta name="keywords" content="financial solutions, home loan, personal loan, business loan, trust line, emi calculator">
+
+  <!-- Google Fonts (Poppins) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome 6 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <!-- AOS Animation Library CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Sticky White Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="img/tlogo.png" alt="Trust Line Logo" class="brand-logo me-2" onerror="this.style.display='none'; document.getElementById('logoTextFallback').style.display='inline-block';">
+        <span id="logoTextFallback" class="brand-text" style="display:none;">Trust<span>Line</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#credit-cards">Credit Cards</a></li>
+          <li class="nav-item"><a class="nav-link" href="#loan-process">Loan Process</a></li>
+          <li class="nav-item"><a class="nav-link" href="#calculator">EMI Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+            <a class="btn btn-gold ripple-btn nav-btn" href="#contact">Apply Now</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-parallax-bg"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-6 mt-lg-0 mt-5 pt-lg-0 pt-4" data-aos="fade-right" data-aos-duration="1000">
+          <span class="badge badge-gold mb-3 px-3 py-2">Premium Fintech Partner</span>
+          <h1 class="hero-title text-dark mb-4">
+            Trusted Financial Solutions for Your <span class="highlight-gold">Bright Future</span>
+          </h1>
+          <p class="hero-subtext text-muted mb-4">
+            Empowering individuals and businesses with fast approvals, transparent terms, and tailored capital solutions built for long-term growth.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#contact" class="btn btn-gold btn-lg ripple-btn">Apply Now <i class="fas fa-arrow-right ms-2"></i></a>
+            <a href="#about" class="btn btn-outline-primary btn-lg ripple-btn">Discover More</a>
+          </div>
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0 text-center position-relative" data-aos="zoom-in" data-aos-duration="1200">
+          <div class="hero-img-wrapper">
+            <img src="img/hero.png" alt="Financial Success Illustration" class="img-fluid hero-main-img" onerror="this.src='https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=800&q=80'">
+            <div class="floating-badge badge-1 floating-element">
+              <i class="fas fa-shield-halved text-primary me-2"></i> 100% Secure Process
+            </div>
+            <div class="floating-badge badge-2 floating-element-reverse">
+              <i class="fas fa-bolt text-warning me-2"></i> 24h Fast Approval
+            </div>
+            <div class="floating-badge badge-3 floating-element">
+              <i class="fas fa-percent text-success me-2"></i> Rates from 8.5% p.a.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path fill="#ffffff" fill-opacity="1" d="M0,192L48,197.3C96,203,192,213,288,197.3C384,181,480,139,576,138.7C672,139,768,181,864,197.3C960,213,1056,203,1152,181.3C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right" data-aos-duration="1000">
+          <div class="about-img-box">
+            <img src="img/about.png" alt="About Trust Line" class="img-fluid rounded-4 shadow-lg" onerror="this.src='https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80'">
+            <div class="experience-card">
+              <span class="exp-number">12+</span>
+              <span class="exp-text">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+          <div class="ps-lg-4">
+            <span class="section-subtitle">About Trust Line</span>
+            <h2 class="section-title mb-3">Your Premier Partner in Capital Growth & Financial Freedom</h2>
+            <p class="text-muted mb-4">
+              At Trust Line, we bridge the gap between financial aspirations and execution. Powered by technology and guided by experienced financial advisors, we simplify lending, insurance, and investment strategies for thousands of happy clients across the nation.
+            </p>
+            
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="vision-mission-box">
+                  <i class="fas fa-bullseye text-primary icon-box mb-2"></i>
+                  <h5>Our Mission</h5>
+                  <p class="small text-muted mb-0">To deliver transparent, swift, and accessible financial tools that drive personal and enterprise stability.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="vision-mission-box">
+                  <i class="fas fa-eye text-primary icon-box mb-2"></i>
+                  <h5>Our Vision</h5>
+                  <p class="small text-muted mb-0">To lead the fintech evolution through integrity, zero hidden terms, and customer-first digital processes.</p>
+                </div>
+              </div>
+            </div>
+
+            <ul class="list-unstyled custom-check-list mb-4">
+              <li><i class="fas fa-circle-check text-gold me-2"></i> Tailored loan structures with flexible repayment tenures</li>
+              <li><i class="fas fa-circle-check text-gold me-2"></i> Complete digital documentation & rapid turnaround</li>
+              <li><i class="fas fa-circle-check text-gold me-2"></i> Dedicated financial advisors for every client</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-wrapper mt-5 pt-4">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-users"></i></div>
+              <h3 class="counter-val" data-target="15000">0</h3>
+              <p class="stat-label">Happy Clients</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-file-signature"></i></div>
+              <h3 class="counter-val" data-target="22500">0</h3>
+              <p class="stat-label">Loans Approved</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-face-smile"></i></div>
+              <h3 class="counter-val" data-target="99">0</h3>
+              <p class="stat-label">% Satisfaction Rate</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="400">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-award"></i></div>
+              <h3 class="counter-val" data-target="12">0</h3>
+              <p class="stat-label">Years Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-padding bg-light-blue">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+        <span class="section-subtitle">What We Offer</span>
+        <h2 class="section-title">Comprehensive Financial Solutions</h2>
+        <p class="text-muted">Designed to support every milestone of your personal life and enterprise goals.</p>
+      </div>
+
+      <div class="row g-4 d-flex align-items-stretch">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-user-gear"></i></div>
+              <h4 class="service-title">Personal Loan</h4>
+              <p class="service-desc">Unsecured funding for emergency needs, travel, education, or wedding expenses with minimal paperwork.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-house-chimney"></i></div>
+              <h4 class="service-title">Home Loan</h4>
+              <p class="service-desc">Turn your dream home into reality with low interest rates, extended tenure, and easy balance transfer.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+              <h4 class="service-title">Business Loan</h4>
+              <p class="service-desc">Scale your commercial operations, manage working capital, or upgrade equipment seamlessly.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-building-columns"></i></div>
+              <h4 class="service-title">Loan Against Property</h4>
+              <p class="service-desc">Unlock high-value liquidity by leveraging residential or commercial real estate equity.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-file-contract"></i></div>
+              <h4 class="service-title">Mortgage Loan</h4>
+              <p class="service-desc">Competitive structured mortgages tailored for real estate investors and commercial acquisitions.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-shield-heart"></i></div>
+              <h4 class="service-title">Insurance Assistance</h4>
+              <p class="service-desc">Protect your family and wealth with comprehensive health, life, and asset insurance policies.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+              <h4 class="service-title">Financial Consultation</h4>
+              <p class="service-desc">Expert, one-on-one advisory services to optimize debt structures, cashflows, and corporate finances.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="service-icon"><i class="fas fa-piggy-bank"></i></div>
+              <h4 class="service-title">Investment Planning</h4>
+              <p class="service-desc">Build wealth over long horizons with high-yield, risk-adjusted portfolio allocation strategies.</p>
+            </div>
+            <a href="#contact" class="service-link mt-3">Learn More <i class="fas fa-chevron-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Premium Credit Card Section -->
+  <section id="credit-cards" class="section-padding credit-card-section">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Premium Credit Cards</span>
+        <h2 class="section-title">Find the Perfect Credit Card for Every Lifestyle</h2>
+        <p class="text-muted">Choose from our curated collection of premium credit cards with exciting rewards, cashback, travel benefits, airport lounge access, and lifestyle privileges. Our experts help you select the best card based on your financial profile.</p>
+      </div>
+
+      <!-- Statistics Row -->
+      <div class="credit-stats mb-5" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="credit-stat-item">
+              <i class="fas fa-credit-card credit-stat-icon"></i>
+              <h4 class="fw-bold text-dark mb-1">100+</h4>
+              <p class="text-muted small mb-0">Credit Cards</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="credit-stat-item">
+              <i class="fas fa-bolt credit-stat-icon"></i>
+              <h4 class="fw-bold text-dark mb-1">Instant Approval*</h4>
+              <p class="text-muted small mb-0">Digital Process</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="credit-stat-item">
+              <i class="fas fa-building-columns credit-stat-icon"></i>
+              <h4 class="fw-bold text-dark mb-1">Top Banking</h4>
+              <p class="text-muted small mb-0">Partners</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="credit-stat-item">
+              <i class="fas fa-headset credit-stat-icon"></i>
+              <h4 class="fw-bold text-dark mb-1">Lifetime</h4>
+              <p class="text-muted small mb-0">Support</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Credit Cards Grid (Desktop: 3, Tablet: 2, Mobile: 1) -->
+      <div class="row g-4 d-flex align-items-stretch">
+        
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="credit-card-card h-100 d-flex flex-column justify-content-between position-relative">
+            <span class="credit-badge">Best Seller</span>
+            <div>
+              <div class="credit-card-img-wrapper">
+                <img src="https://images.pexels.com/photos/164501/pexels-photo-164501.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Platinum Rewards Card" class="credit-card-image" onerror="this.src='https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=600&q=80'">
+              </div>
+              <div class="credit-card-content p-4">
+                <span class="badge badge-gold mb-2 px-2 py-1">Partner Bank</span>
+                <h4 class="fw-bold mb-3">Platinum Rewards Card</h4>
+                <ul class="list-unstyled credit-benefits mb-0">
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> CashBack Offers</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Airport Lounge Access</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Reward Points</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Zero Joining Fee</li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <a href="#contact" class="btn btn-gold w-100 ripple-btn credit-card-btn">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="credit-card-card h-100 d-flex flex-column justify-content-between position-relative">
+            <span class="credit-badge">Best Seller</span>
+            <div>
+              <div class="credit-card-img-wrapper">
+                <img src="https://images.pexels.com/photos/210574/pexels-photo-210574.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Cashback Plus Card" class="credit-card-image" onerror="this.src='https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=600&q=80'">
+              </div>
+              <div class="credit-card-content p-4">
+                <span class="badge badge-gold mb-2 px-2 py-1">Partner Bank</span>
+                <h4 class="fw-bold mb-3">Cashback Plus Card</h4>
+                <ul class="list-unstyled credit-benefits mb-0">
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> CashBack Offers</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Airport Lounge Access</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Reward Points</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Zero Joining Fee</li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <a href="#contact" class="btn btn-gold w-100 ripple-btn credit-card-btn">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="credit-card-card h-100 d-flex flex-column justify-content-between position-relative">
+            <span class="credit-badge">Best Seller</span>
+            <div>
+              <div class="credit-card-img-wrapper">
+                <img src="https://images.pexels.com/photos/259200/pexels-photo-259200.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Travel Elite Card" class="credit-card-image" onerror="this.src='https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=600&q=80'">
+              </div>
+              <div class="credit-card-content p-4">
+                <span class="badge badge-gold mb-2 px-2 py-1">Partner Bank</span>
+                <h4 class="fw-bold mb-3">Travel Elite Card</h4>
+                <ul class="list-unstyled credit-benefits mb-0">
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> CashBack Offers</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Airport Lounge Access</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Reward Points</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Zero Joining Fee</li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <a href="#contact" class="btn btn-gold w-100 ripple-btn credit-card-btn">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="credit-card-card h-100 d-flex flex-column justify-content-between position-relative">
+            <span class="credit-badge">Best Seller</span>
+            <div>
+              <div class="credit-card-img-wrapper">
+                <img src="https://images.pexels.com/photos/50987/money-card-business-credit-card-50987.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Signature Business Card" class="credit-card-image" onerror="this.src='https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=600&q=80'">
+              </div>
+              <div class="credit-card-content p-4">
+                <span class="badge badge-gold mb-2 px-2 py-1">Partner Bank</span>
+                <h4 class="fw-bold mb-3">Signature Business Card</h4>
+                <ul class="list-unstyled credit-benefits mb-0">
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> CashBack Offers</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Airport Lounge Access</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Reward Points</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Zero Joining Fee</li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <a href="#contact" class="btn btn-gold w-100 ripple-btn credit-card-btn">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="credit-card-card h-100 d-flex flex-column justify-content-between position-relative">
+            <span class="credit-badge">Best Seller</span>
+            <div>
+              <div class="credit-card-img-wrapper">
+                <img src="https://images.pexels.com/photos/164501/pexels-photo-164501.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Lifestyle Gold Card" class="credit-card-image" onerror="this.src='https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=600&q=80'">
+              </div>
+              <div class="credit-card-content p-4">
+                <span class="badge badge-gold mb-2 px-2 py-1">Partner Bank</span>
+                <h4 class="fw-bold mb-3">Lifestyle Gold Card</h4>
+                <ul class="list-unstyled credit-benefits mb-0">
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> CashBack Offers</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Airport Lounge Access</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Reward Points</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Zero Joining Fee</li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <a href="#contact" class="btn btn-gold w-100 ripple-btn credit-card-btn">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-12 col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="credit-card-card h-100 d-flex flex-column justify-content-between position-relative">
+            <span class="credit-badge">Best Seller</span>
+            <div>
+              <div class="credit-card-img-wrapper">
+                <img src="https://images.pexels.com/photos/210574/pexels-photo-210574.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Premium Titanium Card" class="credit-card-image" onerror="this.src='https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=600&q=80'">
+              </div>
+              <div class="credit-card-content p-4">
+                <span class="badge badge-gold mb-2 px-2 py-1">Partner Bank</span>
+                <h4 class="fw-bold mb-3">Premium Titanium Card</h4>
+                <ul class="list-unstyled credit-benefits mb-0">
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> CashBack Offers</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Airport Lounge Access</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Reward Points</li>
+                  <li><i class="fas fa-circle-check text-gold me-2"></i> Zero Joining Fee</li>
+                </ul>
+              </div>
+            </div>
+            <div class="px-4 pb-4">
+              <a href="#contact" class="btn btn-gold w-100 ripple-btn credit-card-btn">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Banner CTA Strip -->
+      <div class="credit-cta mt-5 p-4 p-lg-5 text-white" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="row align-items-center">
+          <div class="col-lg-8 mb-4 mb-lg-0 text-center text-lg-start">
+            <h3 class="text-white fw-bold mb-2">Need Help Choosing?</h3>
+            <p class="mb-0 text-white-80 fs-6">Our financial advisors compare multiple banks to recommend the best credit card according to your income, spending habits, and eligibility.</p>
+          </div>
+          <div class="col-lg-4 text-center text-lg-end">
+            <a href="#contact" class="btn btn-gold btn-lg ripple-btn">Compare Credit Cards</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Loan Process Section -->
+  <section id="loan-process" class="section-padding">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Seamless Steps</span>
+        <h2 class="section-title">How Our Loan Process Works</h2>
+        <p class="text-muted">Get access to funds quickly through our streamlined four-step workflow.</p>
+      </div>
+
+      <div class="timeline-wrapper">
+        <div class="row g-4 timeline-row">
+          <div class="col-lg-3 col-md-6 timeline-col" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-step">
+              <div class="step-badge">01</div>
+              <div class="step-icon"><i class="fas fa-laptop-file"></i></div>
+              <h5>Apply</h5>
+              <p class="text-muted">Fill out our simple online form with basic details in under 2 minutes.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 timeline-col" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-step">
+              <div class="step-badge">02</div>
+              <div class="step-icon"><i class="fas fa-user-check"></i></div>
+              <h5>Verification</h5>
+              <p class="text-muted">Our automated systems and expert team verify your submitted documents fast.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 timeline-col" data-aos="fade-up" data-aos-delay="300">
+            <div class="timeline-step">
+              <div class="step-badge">03</div>
+              <div class="step-icon"><i class="fas fa-stamp"></i></div>
+              <h5>Approval</h5>
+              <p class="text-muted">Receive your instant loan offer with fully transparent rates & zero hidden fees.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 timeline-col" data-aos="fade-up" data-aos-delay="400">
+            <div class="timeline-step">
+              <div class="step-badge">04</div>
+              <div class="step-icon"><i class="fas fa-hand-holding-dollar"></i></div>
+              <h5>Disbursement</h5>
+              <p class="text-muted">Approved capital is credited directly to your bank account within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Trust Line -->
+  <section class="section-padding bg-dark-navy text-white position-relative">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+        <span class="badge badge-gold mb-2 px-3 py-2">The Trust Line Advantage</span>
+        <h2 class="section-title text-white">Why Choose Trust Line</h2>
+        <p class="text-white-80">Built on speed, security, and absolute client transparency.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="slide-right" data-aos-delay="100">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-bolt"></i></div>
+            <h4>Fast Approval</h4>
+            <p class="mb-0 text-white-80">Digital verification pipeline ensures record decision speeds and swift payouts.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-shield-cat"></i></div>
+            <h4>Secure Process</h4>
+            <p class="mb-0 text-white-80">Bank-grade encryption protocols safeguard every piece of your personal data.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="slide-left" data-aos-delay="300">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-user-tie"></i></div>
+            <h4>Trusted Advisors</h4>
+            <p class="mb-0 text-white-80">Dedicated finance officers guide you step-by-step through optimal loan options.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="slide-right" data-aos-delay="100">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-arrow-trend-down"></i></div>
+            <h4>Low Interest Rates</h4>
+            <p class="mb-0 text-white-80">Partnered with major institutions to bring you the lowest possible APR brackets.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-headset"></i></div>
+            <h4>Expert Support</h4>
+            <p class="mb-0 text-white-80">Round-the-clock customer assistance available across phone, email, and live chats.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="slide-left" data-aos-delay="300">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+            <h4>Transparent Policies</h4>
+            <p class="mb-0 text-white-80">No unexpected fine print, no hidden processing costs—complete honesty guaranteed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMI Calculator Section -->
+  <section id="calculator" class="section-padding bg-light-blue">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Planning Tool</span>
+        <h2 class="section-title">Smart EMI Calculator</h2>
+        <p class="text-muted">Estimate your monthly commitments and total interest easily before applying.</p>
+      </div>
+
+      <div class="calculator-card glassmorphism p-4 p-md-5" data-aos="zoom-in" data-aos-duration="1000">
+        <div class="row align-items-center">
+          <div class="col-lg-7 pe-lg-5">
+            <div class="calc-group mb-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <label class="form-label fw-600 mb-0">Loan Amount (₹)</label>
+                <input type="number" id="amountInput" class="form-control calc-num-input" value="500000" min="10000" max="10000000" step="10000">
+              </div>
+              <input type="range" class="form-range custom-range" id="amountRange" min="10000" max="10000000" step="10000" value="500000">
+              <div class="d-flex justify-content-between text-muted small">
+                <span>₹10K</span>
+                <span>₹1 Cr</span>
+              </div>
+            </div>
+
+            <div class="calc-group mb-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <label class="form-label fw-600 mb-0">Interest Rate (% p.a.)</label>
+                <input type="number" id="rateInput" class="form-control calc-num-input" value="10.5" min="1" max="30" step="0.1">
+              </div>
+              <input type="range" class="form-range custom-range" id="rateRange" min="1" max="30" step="0.1" value="10.5">
+              <div class="d-flex justify-content-between text-muted small">
+                <span>1%</span>
+                <span>30%</span>
+              </div>
+            </div>
+
+            <div class="calc-group mb-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <label class="form-label fw-600 mb-0">Loan Tenure (Years)</label>
+                <input type="number" id="tenureInput" class="form-control calc-num-input" value="5" min="1" max="30">
+              </div>
+              <input type="range" class="form-range custom-range" id="tenureRange" min="1" max="30" step="1" value="5">
+              <div class="d-flex justify-content-between text-muted small">
+                <span>1 Yr</span>
+                <span>30 Yrs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 mt-4 mt-lg-0">
+            <div class="calc-result-box text-center p-4 rounded-4 shadow-sm">
+              <h5 class="text-uppercase text-muted mb-3 fs-6 fw-bold">Repayment Summary</h5>
+              <div class="mb-4">
+                <span class="text-muted d-block small mb-1">Monthly EMI</span>
+                <h2 class="emi-amount text-primary mb-0" id="monthlyEMI">₹0</h2>
+              </div>
+              <hr>
+              <div class="row g-2 text-start">
+                <div class="col-6">
+                  <span class="text-muted small">Total Interest:</span>
+                  <h6 class="fw-bold text-dark mt-1" id="totalInterest">₹0</h6>
+                </div>
+                <div class="col-6">
+                  <span class="text-muted small">Total Payment:</span>
+                  <h6 class="fw-bold text-dark mt-1" id="totalPayment">₹0</h6>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-gold btn-lg w-100 mt-4 ripple-btn">Apply For This Loan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section-padding">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Client Stories</span>
+        <h2 class="section-title">What Our Borrowers Say</h2>
+        <p class="text-muted">Real experiences from individuals and business owners backed by Trust Line.</p>
+      </div>
+
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-aos="zoom-in">
+        <div class="carousel-inner max-w-800 mx-auto">
+          <div class="carousel-item active">
+            <div class="testimonial-card text-center">
+              <img src="img/testimonials/user1.jpg" alt="Rahul Sharma" class="testimonial-img mb-3" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80'">
+              <p class="review-text">"Trust Line approved my business expansion loan in less than 24 hours. Their transparency and quick disbursal helped us capture a key market opportunity!"</p>
+              <h5 class="client-name mb-1">Rahul Sharma</h5>
+              <span class="text-muted small">CEO, Apex Solutions</span>
+              <div class="star-rating mt-2">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-card text-center">
+              <img src="img/testimonials/user2.jpg" alt="Priya Verma" class="testimonial-img mb-3" onerror="this.src='https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80'">
+              <p class="review-text">"Securing a home loan felt overwhelming until I spoke with Trust Line. Their advisors made the documentation effortless. Highly recommended!"</p>
+              <h5 class="client-name mb-1">Priya Verma</h5>
+              <span class="text-muted small">Homeowner</span>
+              <div class="star-rating mt-2">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testimonial-card text-center">
+              <img src="img/testimonials/user3.jpg" alt="Ankit Mehta" class="testimonial-img mb-3" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80'">
+              <p class="review-text">"Low interest rates and zero hidden charges. The EMI calculator gave me absolute clarity before committing. Fantastic modern service!"</p>
+              <h5 class="client-name mb-1">Ankit Mehta</h5>
+              <span class="text-muted small">Entrepreneur</span>
+              <div class="star-rating mt-2">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section-padding bg-light-blue">
+    <div class="container">
+      <div class="text-center max-w-700 mx-auto mb-5" data-aos="fade-up">
+        <span class="section-subtitle">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="text-muted">Find quick answers to common queries about our loan products and policies.</p>
+      </div>
+
+      <div class="accordion custom-accordion max-w-800 mx-auto" id="faqAccordion" data-aos="fade-up">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+              What documents are required to apply for a loan?
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Standard applications require Proof of Identity (Aadhar/Passport/PAN), Proof of Address, Bank Statements for the last 6 months, and Income Proof (Salary Slips or IT Returns).
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+              How long does the loan approval process take?
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              With our digital verification system, personal and business loan approvals take between 4 to 24 hours. Disbursement occurs immediately following final agreement signing.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+              Are there any hidden charges or processing fees?
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              No. Trust Line operates on strict 100% transparency. All processing fees, interest terms, and prepayment options are communicated upfront before you sign.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour">
+              Can I prepay my loan before the tenure completes?
+            </button>
+          </h2>
+          <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, part-prepayments and full foreclosure options are available. Depending on your loan category, minimal or zero foreclosure charges apply after a lock-in window.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-5" data-aos="fade-right">
+          <span class="section-subtitle">Get In Touch</span>
+          <h2 class="section-title mb-4">Let's Discuss Your Financial Needs</h2>
+          <p class="text-muted mb-4">Fill out the form or reach out directly to our team. We are here to help you navigate your best borrowing options.</p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item d-flex align-items-center mb-4">
+              <div class="contact-icon me-3"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="d-block text-muted small">Call Us Directly</span>
+                <a href="tel:9875465177" class="fw-bold text-dark text-decoration-none">9875465177</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item d-flex align-items-center mb-4">
+              <div class="contact-icon me-3"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="d-block text-muted small">Send An Email</span>
+                <a href="mailto:amitmishra98754@gmail.com" class="fw-bold text-dark text-decoration-none">amitmishra98754@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info-item d-flex align-items-center mb-4">
+              <div class="contact-icon me-3"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <span class="d-block text-muted small">Head Office</span>
+                <span class="fw-bold text-dark">Fintech Tower, Tech Park Road, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-placeholder mt-4 rounded-4 overflow-hidden shadow-sm">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3684.0203875323864!2d88.4312063153545!3d22.57833093845014!2m3!1f0!1s0!0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0275b1c8f1e319%3A0x6b8f0f0b4d4cf525!2sSector%20V%2C%20Salt%20Lake%20City%2C%20Kolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="contact-form-card glassmorphism p-4 p-md-5">
+            <h3 class="mb-4">Quick Financial Inquiry</h3>
+            <form id="contactForm" onsubmit="handleFormSubmit(event)">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control" id="fullName" placeholder="Your Name" required>
+                    <label for="fullName">Full Name</label>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="tel" class="form-control" id="phone" placeholder="Phone Number" required>
+                    <label for="phone">Phone Number</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <input type="email" class="form-control" id="email" placeholder="Email Address" required>
+                    <label for="email">Email Address</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <textarea class="form-control" placeholder="Leave a message here" id="message" style="height: 130px" required></textarea>
+                    <label for="message">Message / Required Loan Amount</label>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-gold btn-lg w-100 ripple-btn mt-2" type="submit">Submit Request <i class="fas fa-paper-plane ms-2"></i></button>
+                </div>
+              </div>
+            </form>
+            <div id="formSuccessMessage" class="alert alert-success mt-3 d-none" role="alert">
+              Thank you! Your inquiry has been received. Our team will contact you shortly.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container text-white">
+      <div class="row g-4 mb-5">
+        <div class="col-lg-4 col-md-6">
+          <a class="footer-brand d-inline-block mb-3" href="#home">
+            <span class="brand-text text-white">Trust<span>Line</span></span>
+          </a>
+          <p class="text-white-80 mb-4">
+            Trust Line is your dependable capital partner. Delivering innovative fintech solutions, transparent loans, and strategic planning for individual and business success.
+          </p>
+          <div class="social-links d-flex gap-2">
+            <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#credit-cards">Credit Cards</a></li>
+            <li><a href="#loan-process">Loan Process</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Our Services</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#services">Personal Loan</a></li>
+            <li><a href="#services">Home Loan</a></li>
+            <li><a href="#services">Business Loan</a></li>
+            <li><a href="#services">Loan Against Property</a></li>
+            <li><a href="#services">Insurance Assistance</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="footer-title">Direct Contact</h5>
+          <ul class="list-unstyled footer-contact">
+            <li class="mb-2"><i class="fas fa-phone me-2 text-gold"></i> <a href="tel:9875465177" class="text-white text-decoration-none">9875465177</a></li>
+            <li class="mb-2"><i class="fas fa-envelope me-2 text-gold"></i> <a href="mailto:amitmishra98754@gmail.com" class="text-white text-decoration-none">amitmishra98754@gmail.com</a></li>
+            <li><i class="fas fa-clock me-2 text-gold"></i> Mon - Sat: 9:30 AM - 6:30 PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="border-secondary mb-4">
+
+      <div class="row align-items-center copyright-row">
+        <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+          <p class="mb-0 text-white-80">&copy; 2026 Trust Line. All Rights Reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0 text-white-80">Designed & Developed by <a href="https://skcinfotech.in/" target="_blank" rel="noopener" class="text-gold text-decoration-none fw-bold">SKC Infotech</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Sticky Action Buttons -->
+  <a href="https://wa.me/919875465177" target="_blank" class="floating-btn whatsapp-btn" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <a href="tel:9875465177" class="floating-btn call-btn" aria-label="Call Now">
+    <i class="fas fa-phone"></i>
+  </a>
+  <button id="backToTop" class="floating-btn back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JS CDN Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <!-- Inline Application Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      AOS.init({
+        duration: 900,
+        once: true,
+        easing: 'ease-in-out'
+      });
+      
+      initEMICalculator();
+      initCounters();
+    });
+
+    const navbar = document.getElementById('mainNavbar');
+    const progressBar = document.getElementById('scroll-progress');
+    const backToTopBtn = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        navbar.classList.add('navbar-scrolled');
+      } else {
+        navbar.classList.remove('navbar-scrolled');
+      }
+
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      if (progressBar) progressBar.style.width = scrolled + "%";
+
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add('show');
+      } else {
+        backToTopBtn.classList.remove('show');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          e.preventDefault();
+          const offset = 110;
+          const elementPosition = targetElement.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+
+          const navCollapse = document.getElementById('navbarNav');
+          if (navCollapse.classList.contains('show')) {
+            const bsCollapse = new bootstrap.Collapse(navCollapse);
+            bsCollapse.hide();
+          }
+        }
+      });
+    });
+
+    function initCounters() {
+      const counters = document.querySelectorAll('.counter-val');
+      let animated = false;
+
+      const triggerCounters = () => {
+        const statsSection = document.querySelector('.stats-wrapper');
+        if (!statsSection) return;
+        const sectionPos = statsSection.getBoundingClientRect().top;
+        const screenPos = window.innerHeight / 1.2;
+
+        if (sectionPos < screenPos && !animated) {
+          animated = true;
+          counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            let count = 0;
+            const speed = target / 80;
+
+            const updateCount = () => {
+              count += speed;
+              if (count < target) {
+                counter.innerText = Math.ceil(count).toLocaleString();
+                setTimeout(updateCount, 20);
+              } else {
+                counter.innerText = target.toLocaleString();
+              }
+            };
+            updateCount();
+          });
+        }
+      };
+
+      window.addEventListener('scroll', triggerCounters);
+      triggerCounters();
+    }
+
+    function initEMICalculator() {
+      const amountInput = document.getElementById('amountInput');
+      const amountRange = document.getElementById('amountRange');
+      const rateInput = document.getElementById('rateInput');
+      const rateRange = document.getElementById('rateRange');
+      const tenureInput = document.getElementById('tenureInput');
+      const tenureRange = document.getElementById('tenureRange');
+
+      const monthlyEMIEl = document.getElementById('monthlyEMI');
+      const totalInterestEl = document.getElementById('totalInterest');
+      const totalPaymentEl = document.getElementById('totalPayment');
+
+      function syncAndCalculate(source, target) {
+        target.value = source.value;
+        calculateEMI();
+      }
+
+      amountInput.addEventListener('input', () => syncAndCalculate(amountInput, amountRange));
+      amountRange.addEventListener('input', () => syncAndCalculate(amountRange, amountInput));
+
+      rateInput.addEventListener('input', () => syncAndCalculate(rateInput, rateRange));
+      rateRange.addEventListener('input', () => syncAndCalculate(rateRange, rateInput));
+
+      tenureInput.addEventListener('input', () => syncAndCalculate(tenureInput, tenureRange));
+      tenureRange.addEventListener('input', () => syncAndCalculate(tenureRange, tenureInput));
+
+      function calculateEMI() {
+        const P = parseFloat(amountInput.value) || 0;
+        const annualRate = parseFloat(rateInput.value) || 0;
+        const N = (parseFloat(tenureInput.value) || 0) * 12;
+
+        if (P <= 0 || annualRate <= 0 || N <= 0) {
+          monthlyEMIEl.innerText = "₹0";
+          totalInterestEl.innerText = "₹0";
+          totalPaymentEl.innerText = "₹0";
+          return;
+        }
+
+        const R = annualRate / 12 / 100;
+        const emi = (P * R * Math.pow(1 + R, N)) / (Math.pow(1 + R, N) - 1);
+        const totalPayment = emi * N;
+        const totalInterest = totalPayment - P;
+
+        monthlyEMIEl.innerText = "₹" + Math.round(emi).toLocaleString('en-IN');
+        totalInterestEl.innerText = "₹" + Math.round(totalInterest).toLocaleString('en-IN');
+        totalPaymentEl.innerText = "₹" + Math.round(totalPayment).toLocaleString('en-IN');
+      }
+
+      calculateEMI();
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const successMsg = document.getElementById('formSuccessMessage');
+      const form = document.getElementById('contactForm');
+      
+      successMsg.classList.remove('d-none');
+      form.reset();
+
+      setTimeout(() => {
+        successMsg.classList.add('d-none');
+      }, 5000);
+    }
+  </script>
+</body>
+</html>
